@@ -31,7 +31,15 @@ app.get("/api/posts/sum", (req, res) => {
   const sum = numA + numB;
   res.json({ a: numA, b: numB, sum });
 });
-
+app.get("/api/users", (req, res) => {
+  res.send( "danh sach user" );
+});
+app.get("/api/products", (req, res) => {
+  res.send( "danh sach products" );
+});
+app.get("/api/posts", (req, res) => {
+  res.send( "danh sach Posts" );
+});
 // Chạy server
 app.listen(port, () => {
   console.log(`✅ Server chạy tại http://localhost:${port}`);
